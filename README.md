@@ -6,10 +6,8 @@ This project focuses on analyzing Human Resources (HR) data to understand workfo
 An interactive Power BI dashboard was developed to help HR teams monitor workforce metrics, identify attrition patterns, and support data-driven HR decisions.
 
 ## Dashboard Preview
+<img width="1133" height="633" alt="image" src="https://github.com/user-attachments/assets/05de55f9-5152-45c4-a2f1-f3d6eab0405c" />
 
-![HR Analytics Dashboard](Dashboard.png)
-
-> Replace `Dashboard.png` with the actual dashboard screenshot filename uploaded to this repository.
 
 ## Objectives
 - Analyze overall employee distribution.
