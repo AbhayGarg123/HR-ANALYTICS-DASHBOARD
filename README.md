@@ -1,59 +1,63 @@
-# HR Analytics Dashboard | Power BI
+# HR Analytics Dashboard
 
-## Project Overview
-This project focuses on analyzing Human Resources (HR) data to understand workforce distribution, employee attrition, and key employee demographics.
-
-An interactive Power BI dashboard was developed to help HR teams monitor workforce metrics, identify attrition patterns, and support data-driven HR decisions.
+An interactive Power BI dashboard for exploring workforce demographics, employee attrition, and key HR metrics. The dashboard helps HR teams identify workforce trends and make informed decisions about retention and planning.
 
 ## Dashboard Preview
-<img width="1133" height="633" alt="image" src="https://github.com/user-attachments/assets/05de55f9-5152-45c4-a2f1-f3d6eab0405c" />
 
+![HR Analytics Dashboard](Dashboard.png.png)
 
-## Objectives
-- Analyze overall employee distribution.
-- Monitor employee attrition and attrition rate.
-- Identify attrition patterns across different age groups.
-- Analyze attrition by job role and education field.
-- Understand the relationship between salary levels and employee attrition.
-- Explore workforce demographics and employee satisfaction.
+## Project Objectives
 
-## Key Performance Indicators (KPIs)
-- Total Employee Count
-- Attrition Count
-- Attrition Rate
-- Average Employee Age
-- Average Monthly Income
-- Average Years at Company
+- Review workforce composition and employee demographics.
+- Monitor employee attrition and the overall attrition rate.
+- Compare attrition across age groups, job roles, education fields, and salary bands.
+- Explore employee satisfaction and its relationship to workforce trends.
+- Support data-informed workforce planning and retention discussions.
+
+## Key Metrics
+
+- Total employee count
+- Attrition count and attrition rate
+- Average employee age
+- Average monthly income
+- Average years at the company
 
 ## Dashboard Features
-- Employee attrition analysis by age group.
-- Attrition analysis across different job roles.
-- Salary slab-wise attrition analysis.
-- Education field-wise attrition analysis.
-- Gender-wise workforce and attrition analysis.
+
+- Attrition analysis by age group and job role.
+- Salary-band and education-field comparisons.
+- Gender-based workforce and attrition views.
 - Job satisfaction analysis.
-- Interactive filters and slicers for exploring HR data.
+- Interactive filters and slicers for exploring the dataset.
 
-## Tools & Technologies
-- **Power BI Desktop** – Dashboard development and data visualization.
-- **Microsoft Excel / CSV** – Dataset handling and data preparation.
-- **Power Query** – Data cleaning and transformation.
-- **DAX** – Calculated measures and KPI calculations.
+## Tools and Technologies
 
-## Key Business Insights
-The dashboard helps HR teams:
-- Identify employee groups with higher attrition.
-- Understand which job roles experience greater employee turnover.
-- Explore salary-related attrition patterns.
-- Monitor employee satisfaction levels.
-- Make more informed workforce planning and retention decisions.
+- **Power BI Desktop** — dashboard development and visualization.
+- **Power Query** — data preparation and transformation.
+- **DAX** — calculated measures and KPI calculations.
+- **CSV / Microsoft Excel** — source data format and data handling.
+
+## Repository Structure
+
+```text
+HR-ANALYTICS-DASHBOARD/
+├── Dashboard.png.png              # Dashboard preview image
+├── HR_Analytics.csv                # HR analytics dataset
+├── HR_Analytics_Dashboard.pbix     # Power BI dashboard file
+└── README.md                       # Project documentation
+```
 
 ## Dataset
-The project uses an HR Analytics employee dataset containing information related to:
-- Employee demographics
-- Job roles and departments
-- Salary and monthly income
-- Years at company
-- Employee satisfaction
-- Attrition status
 
+`HR_Analytics.csv` contains employee-level information used in the dashboard, including demographics, job details, income, tenure, satisfaction, and attrition status.
+
+## Open the Dashboard
+
+1. Download or clone this repository.
+2. Open `HR_Analytics_Dashboard.pbix` in Power BI Desktop.
+3. If prompted, connect the report to `HR_Analytics.csv` in the project directory and refresh the data.
+4. Use the dashboard filters and slicers to explore the workforce metrics.
+
+## Business Value
+
+The dashboard provides a consolidated view of workforce composition and attrition patterns. HR teams can use these views to identify areas for further investigation, compare trends across employee groups, and inform retention and workforce-planning decisions.
